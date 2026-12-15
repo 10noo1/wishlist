@@ -226,18 +226,29 @@ body.interests {
 }
 .stage [hidden] { display: none; }
 
-.logo {
+.logo-ring {
   position: absolute;
   top: 50%; left: 50%;
   transform: translate(-50%, -50%);
   width: clamp(15rem, 54vmin, 34rem);
   aspect-ratio: 1;
+  border-radius: 50%;
+  border: 2px solid var(--ink);
+  background: var(--card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
-/* .stage img (above) sets object-fit: cover and is more specific than .logo,
-   so the logo needs its own matching selector to show whole inside the circle */
-.stage .logo {
+/* the logo is a plain rectangle inside the circle, so the circle can never crop it */
+.stage .logo-ring img {
+  position: static;
+  width: 70%;          /* smaller number = smaller logo */
+  height: 70%;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
   object-fit: contain;
-  padding: 11%;   /* bigger number = smaller picture inside the circle */
+  padding: 0;
 }
 
 /* each character: a circle with its name underneath */
@@ -261,7 +272,7 @@ body.interests {
 .c1 { top: 4%;     left: 3%;  width: clamp(9rem, 30vmin, 19rem); }
 .c2 { top: 1%;     right: 5%; width: clamp(9rem, 28vmin, 18rem); }
 .c3 { bottom: 2%;  left: 7%;  width: clamp(9rem, 29vmin, 18rem); }
-.c4 { bottom: 6%;  right: 4%; width: clamp(9rem, 31vmin, 20rem); }
+.c4 { bottom: 1%;  right: 1%;  width: clamp(9rem, 28vmin, 18rem); }
 
 @media (prefers-reduced-motion: reduce) { .stage { transition: none; } }
 
@@ -272,7 +283,7 @@ body.interests {
   .back { margin-bottom: .25rem; }
   .interest { padding: 1rem .5rem; }
   .stage { height: 40rem; }
-  .logo { width: 15rem; }
+  .logo-ring { width: 15rem; }
   .c1, .c2, .c3, .c4 { width: 8.5rem; }
   .char figcaption { font-size: .85rem; }
 }
