@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do not get me</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/wishlist.css">
+</head>
+<body class="wishlist">
+  <main class="panel">
+    <header class="bar">
+      <div class="title">
+        <a class="back" href="index.html">Back</a>
+        <h1>Do not get me</h1>
+        <p id="summary" class="summary"></p>
+      </div>
+      <label class="filter">
+        Sort
+        <select id="sort">
+          <option value="csv">Original order</option>
+          <option value="az">Name: A to Z</option>
+          <option value="za">Name: Z to A</option>
+        </select>
+      </label>
+    </header>
+
+    <div id="grid" class="list" aria-live="polite">
+      <p class="empty">Loading list...</p>
+    </div>
+  </main>
+
+  <script src="js/donotget.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wishlist</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/wishlist.css">
+</head>
+<body class="wishlist">
+  <main class="panel">
+    <header class="bar">
+      <div class="title">
+        <a class="back" href="index.html">Back</a>
+        <h1>Wishlist</h1>
+        <p id="summary" class="summary"></p>
+      </div>
+      <label class="filter">
+        Filter
+        <select id="filter">
+          <option value="recommended">Recommended</option>
+          <option value="low">Price: low to high</option>
+          <option value="high">Price: high to low</option>
+          <option value="sale">On sale only</option>
+        </select>
+      </label>
+    </header>
+
+    <div id="grid" class="list" aria-live="polite">
+      <p class="empty">Loading wishlist...</p>
+    </div>
+  </main>
+
+  <script src="js/wishlist.js"></script>
+</body>
+</html>
