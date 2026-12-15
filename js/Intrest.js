@@ -37,11 +37,24 @@ function parseCSV(text) {
 }
 
 function imagePath(v) {
-  v = (v || '').trim();
-  if (!v) return '';
-  if (!/\.(png|jpe?g|webp|gif|svg)$/i.test(v) && !/^(https?:|data:)/i.test(v)) v += '.png';
-  if (!/^(https?:|data:|\/|images\/)/i.test(v)) v = 'images/' + v;
-  return /^(https?:|data:)/i.test(v) ? v : encodeURI(v);   // spaces in file names are fine
+    v = (v || '').trim();
+
+    if (!v) return '';
+
+    // Add .png if no image extension exists
+    if (!/\.(png|jpe?g|webp|gif|svg)$/i.test(v)
+        && !/^(https?:|data:)/i.test(v)) {
+        v += '.png';
+    }
+
+    // Add images/ if no folder is specified
+    if (!/^(https?:|data:|\/|images\/)/i.test(v)) {
+        v = 'images/' + v;
+    }
+
+    return /^(https?:|data:)/i.test(v)
+        ? v
+        : encodeURI(v);
 }
 
 function parseChar(cell) {
@@ -119,7 +132,7 @@ function buildMenu() {
 }
 
 // Tries Intrest.csv first, then the older spellings (file names are case-sensitive on GitHub Pages)
-const CSV_NAMES = ['Intrest.csv', 'Intrests.csv', 'intrest.csv'];
+const CSV_NAMES = ['Intrests.csv',];
 function loadCSV(i = 0) {
   if (i >= CSV_NAMES.length) return Promise.reject(new Error('no csv'));
   return fetch(CSV_NAMES[i])

@@ -9,11 +9,11 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #171c20;
-    --card: #202b26;
+    --card: #29202b;
     --ink: #eef0e6;
-    --accent: #8fc3b0;
-    --accent-ink: #17201c;
-    --warn: #e58a99;
+    --accent: #b38fc3;
+    --accent-ink: #1d1720;
+    --warn: #e58add;
   }
 }
 * { box-sizing: border-box; }
