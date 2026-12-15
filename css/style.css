@@ -169,7 +169,7 @@ body.interests {
   padding: 2.25rem 0 2.5rem;
   overflow: hidden;
 }
-.back {
+.interests .back {
   align-self: center;
   margin-bottom: 1rem;
   color: var(--accent);
@@ -179,7 +179,7 @@ body.interests {
 }
 .back:hover { text-decoration: underline; }
 
-.list {
+.interests .list {
   flex: 1;
   margin: 0;
   padding: 0 1rem 0 1.25rem;
@@ -187,9 +187,9 @@ body.interests {
   overflow-y: auto;
   scrollbar-color: var(--ink) transparent;
 }
-.list li { border-bottom: 2px solid var(--ink); margin: 0 .5rem; }
-.list li:last-child { border-bottom: 0; }
-.list .empty { text-align: center; opacity: .7; padding: 1rem 0; }
+.interests .list li { border-bottom: 2px solid var(--ink); margin: 0 .5rem; }
+.interests .list li:last-child { border-bottom: 0; }
+.interests .list .empty { text-align: center; opacity: .7; padding: 1rem 0; }
 
 .interest {
   display: block;
@@ -280,7 +280,7 @@ body.interests {
 @media (max-width: 48rem) {
   .layout { grid-template-columns: 1fr; }
   .menu { height: 13rem; min-height: 0; border-radius: 2rem; padding: 1rem 0; }
-  .back { margin-bottom: .25rem; }
+  .interests .back { margin-bottom: .25rem; }
   .interest { padding: 1rem .5rem; }
   .stage { height: 40rem; }
   .logo-ring { width: 15rem; }
