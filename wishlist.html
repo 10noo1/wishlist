@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Do not get me</title>
+<title>Wishlist</title>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="wishlist">
@@ -11,24 +11,25 @@
     <header class="bar">
       <div class="title">
         <a class="back" href="index.html">Back</a>
-        <h1>Do not get me</h1>
+        <h1>Wishlist</h1>
         <p id="summary" class="summary"></p>
       </div>
       <label class="filter">
-        Sort
-        <select id="sort">
-          <option value="csv">Original order</option>
-          <option value="az">Name: A to Z</option>
-          <option value="za">Name: Z to A</option>
+        Filter
+        <select id="filter">
+          <option value="recommended">Recommended</option>
+          <option value="low">Price: low to high</option>
+          <option value="high">Price: high to low</option>
+          <option value="sale">On sale only</option>
         </select>
       </label>
     </header>
 
     <div id="grid" class="list" aria-live="polite">
-      <p class="empty">Loading list...</p>
+      <p class="empty">Loading wishlist...</p>
     </div>
   </main>
 
-  <script src="js/donotget.js"></script>
+  <script src="js/wishlist.js"></script>
 </body>
 </html>
