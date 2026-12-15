@@ -1,6 +1,6 @@
 :root {
-  --bg: #e9ecdf;
-  --card: #fbfaf5;
+  --bg: #e6dfec;
+  --card: #faf5fb;
   --ink: #2a2230;
   --accent: #552f5d;
   --accent-ink: #fbf5f8;
@@ -8,9 +8,9 @@
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #171c20;
+    --bg: #1c1720;
     --card: #29202b;
-    --ink: #eef0e6;
+    --ink: #efe6f0;
     --accent: #b38fc3;
     --accent-ink: #1d1720;
     --warn: #e58add;
